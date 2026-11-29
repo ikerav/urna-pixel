@@ -1,4 +1,48 @@
 {
   "electionId": "ES-G-2026-11-29",
-  "polls": []
+  "polls": [
+    {
+      "id": "gesop-adelaide-20261128",
+      "kind": "international",
+      "publishedAt": "2026-11-28",
+      "pollster": "GESOP",
+      "publisher": "The Adelaide Review",
+      "method": "Tracking preelectoral de ámbito estatal. Quinta ola.",
+      "sourceUrl": "https://www.libertaddigital.com/espana/2026-11-28/ultimo-sondeo-australiano-bajan-pp-y-psoe-mientras-suben-vox-y-frente-amplio-7499005/",
+      "note": "Edición australiana. Cuatro estimaciones y horquillas transcritas por Libertad Digital. Frente Amplio figura con la agrupación territorial publicada.",
+      "fieldStart": "2026-11-25",
+      "fieldEnd": "2026-11-27",
+      "sample": 900,
+      "margin": null,
+      "confidence": null,
+      "voteShare": {
+        "PP": 32.1,
+        "PSOE": 27.8,
+        "VOX": 16.6,
+        "FA": 8.7
+      },
+      "seatPoint": {},
+      "seats": {
+        "PP": [
+          130,
+          136
+        ],
+        "PSOE": [
+          107,
+          112
+        ],
+        "VOX": [
+          52,
+          57
+        ],
+        "FA": [
+          14,
+          18
+        ]
+      },
+      "nonComparable": [
+        "FA"
+      ]
+    }
+  ]
 }
