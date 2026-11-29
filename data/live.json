@@ -1,0 +1,16 @@
+{
+  "electionId": "ES-G-2026-11-29",
+  "updatedAt": null,
+  "phase": "waiting",
+  "source": {
+    "name": "Ministerio del Interior · 29N Responde",
+    "url": "https://29nresponde.es/es/resultados/"
+  },
+  "national": {
+    "counted": null,
+    "turnout": null,
+    "advances": [],
+    "parties": []
+  },
+  "provinces": {}
+}

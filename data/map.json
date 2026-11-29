@@ -1,0 +1,504 @@
+{
+  "viewBox": "0 0 119 90",
+  "provinces": [
+    {
+      "id": "01",
+      "code": "VI",
+      "name": "Araba/Álava",
+      "seats": 4,
+      "path": "M52 9H53V8H54V10H57V11H60V14H58V15H59V16H56V15H55V14H57V13H55V14H54V13H53V12H52V11H53V10H52Z",
+      "x": 56.5,
+      "y": 11.5
+    },
+    {
+      "id": "02",
+      "code": "AB",
+      "name": "Albacete",
+      "seats": 4,
+      "path": "M55 53H56V52H65V51H68V52H70V53H69V55H70V56H72V59H70V58H69V59H67V63H62V64H61V65H60V66H58V62H57V61H56V59H57V58H56V57H55Z",
+      "x": 62.5,
+      "y": 57.5
+    },
+    {
+      "id": "03",
+      "code": "A",
+      "name": "Alicante/Alacant",
+      "seats": 12,
+      "path": "M71 59H72V58H75V57H79V56H81V57H82V59H80V60H79V61H77V62H76V64H75V67H74V68H73V67H72V66H71V64H72V63H71Z",
+      "x": 75.5,
+      "y": 60.5
+    },
+    {
+      "id": "04",
+      "code": "AL",
+      "name": "Almería",
+      "seats": 6,
+      "path": "M53 79H54V76H55V75H57V73H58V72H59V71H60V68H63V72H64V73H66V74H65V76H64V79H63V80H62V81H60V80H58V81H57V82H55V81H53Z",
+      "x": 60.5,
+      "y": 75.5
+    },
+    {
+      "id": "05",
+      "code": "AV",
+      "name": "Ávila",
+      "seats": 3,
+      "path": "M30 40H31V39H33V36H35V34H36V31H39V32H40V34H41V36H42V37H43V38H42V40H41V41H40V42H39V41H38V42H37V43H34V42H33V41H30ZM43 36H44V37H43Z",
+      "x": 37.5,
+      "y": 37.5
+    },
+    {
+      "id": "06",
+      "code": "BA",
+      "name": "Badajoz",
+      "seats": 5,
+      "path": "M15 60H16V57H17V56H18V55H19V54H18V53H17V51H19V50H20V51H21V53H25V54H31V53H33V52H35V51H38V50H39V53H38V54H37V57H36V58H35V59H34V60H32V61H31V65H30V64H28V66H26V67H25V66H22V65H20V64H17V62H16V61H15Z",
+      "x": 24.5,
+      "y": 59.5
+    },
+    {
+      "id": "07",
+      "code": "PM",
+      "name": "Illes Balears",
+      "seats": 8,
+      "path": "M91 54H92V53H94V55H93V56H91ZM92 57H93V58H92ZM100 47H101V46H102V45H103V44H105V43H107V45H110V47H109V48H108V50H107V51H106V50H104V49H103V48H102V49H101V48H100ZM112 41H116V42H117V44H115V43H113V42H112Z",
+      "x": 105.5,
+      "y": 46.5
+    },
+    {
+      "id": "08",
+      "code": "B",
+      "name": "Barcelona",
+      "seats": 32,
+      "path": "M91 23H92V22H93V17H96V19H99V20H100V21H99V23H102V25H100V26H99V27H98V28H97V29H95V30H93V28H92V27H91Z",
+      "x": 95.5,
+      "y": 23.5
+    },
+    {
+      "id": "09",
+      "code": "BU",
+      "name": "Burgos",
+      "seats": 4,
+      "path": "M43 14H44V13H47V12H46V10H47V9H51V8H52V10H53V11H52V12H53V13H54V14H55V15H53V21H54V23H53V24H51V25H50V26H49V27H46V26H45V23H46V22H45V21H44V19H43ZM55 13H57V14H55Z",
+      "x": 48.5,
+      "y": 17.5
+    },
+    {
+      "id": "10",
+      "code": "CC",
+      "name": "Cáceres",
+      "seats": 4,
+      "path": "M14 47H19V45H20V42H19V41H20V40H21V41H23V40H24V39H25V38H26V39H27V40H30V41H33V42H34V43H33V45H34V46H35V50H36V51H35V52H33V53H31V54H25V53H21V51H20V50H19V51H16V49H15V48H14Z",
+      "x": 26.5,
+      "y": 46.5
+    },
+    {
+      "id": "11",
+      "code": "CA",
+      "name": "Cádiz",
+      "seats": 8,
+      "path": "M23 79H24V78H25V79H28V78H31V77H32V78H35V79H33V81H32V82H31V83H32V84H33V87H32V88H31V89H30V88H28V87H26V86H25V84H24V82H23Z",
+      "x": 28.5,
+      "y": 83.5
+    },
+    {
+      "id": "12",
+      "code": "CS",
+      "name": "Castellón/Castelló",
+      "seats": 5,
+      "path": "M72 44H73V43H74V42H75V41H76V40H77V37H76V36H77V35H79V36H82V37H83V38H84V39H83V41H82V42H81V43H80V45H79V46H78V47H77V46H76V47H74V46H73V45H72Z",
+      "x": 78.5,
+      "y": 41.5
+    },
+    {
+      "id": "13",
+      "code": "CR",
+      "name": "Ciudad Real",
+      "seats": 5,
+      "path": "M36 57H37V54H38V53H39V50H40V49H41V50H43V49H45V50H44V51H45V52H49V51H51V50H55V51H56V53H55V57H56V58H57V59H56V61H54V62H52V61H50V62H40V61H39V60H37V59H36ZM37 49H38V51H37Z",
+      "x": 44.5,
+      "y": 56.5
+    },
+    {
+      "id": "14",
+      "code": "CO",
+      "name": "Córdoba",
+      "seats": 6,
+      "path": "M31 61H32V60H34V59H35V58H36V59H37V60H39V61H40V62H42V63H43V66H42V69H43V71H44V74H43V75H39V74H37V72H36V70H33V68H32V66H31ZM32 70H33V71H32Z",
+      "x": 37.5,
+      "y": 65.5
+    },
+    {
+      "id": "15",
+      "code": "C",
+      "name": "A Coruña",
+      "seats": 8,
+      "path": "M2 7H3V6H5V5H10V3H11V2H12V1H15V4H14V6H13V11H9V12H6V13H5V14H3V10H2Z",
+      "x": 8.5,
+      "y": 8.5
+    },
+    {
+      "id": "16",
+      "code": "CU",
+      "name": "Cuenca",
+      "seats": 3,
+      "path": "M53 42H55V40H56V39H58V38H60V37H63V39H64V40H65V41H66V42H67V43H68V44H70V45H69V47H68V48H67V51H65V52H56V51H55V50H54V47H53Z",
+      "x": 60.5,
+      "y": 44.5
+    },
+    {
+      "id": "17",
+      "code": "GI",
+      "name": "Girona",
+      "seats": 6,
+      "path": "M93 15H95V16H97V15H98V16H101V15H103V14H104V15H105V16H106V17H105V19H106V22H105V23H103V24H102V23H99V21H100V20H99V19H96V17H94V16H93Z",
+      "x": 101.5,
+      "y": 18.5
+    },
+    {
+      "id": "18",
+      "code": "GR",
+      "name": "Granada",
+      "seats": 7,
+      "path": "M42 75H43V74H44V73H47V72H49V71H54V70H55V68H56V67H57V66H60V67H61V68H60V71H59V72H58V73H57V75H55V76H54V79H53V81H47V80H46V79H44V78H43V77H42Z",
+      "x": 50.5,
+      "y": 75.5
+    },
+    {
+      "id": "19",
+      "code": "GU",
+      "name": "Guadalajara",
+      "seats": 3,
+      "path": "M49 31H50V30H54V29H55V30H57V31H58V32H62V31H63V32H64V33H65V34H66V38H65V39H63V37H60V38H58V39H56V40H55V42H53V41H52V38H51V37H50V32H49Z",
+      "x": 56.5,
+      "y": 34.5
+    },
+    {
+      "id": "20",
+      "code": "SS",
+      "name": "Gipuzkoa",
+      "seats": 6,
+      "path": "M57 10H58V7H62V6H64V8H63V9H62V11H57Z",
+      "x": 60.5,
+      "y": 8.5
+    },
+    {
+      "id": "21",
+      "code": "H",
+      "name": "Huelva",
+      "seats": 5,
+      "path": "M13 70H14V68H15V67H16V66H17V65H18V64H20V65H22V66H25V67H26V68H25V69H23V71H24V76H23V78H22V77H20V76H18V75H14V71H13ZM23 78H24V79H23Z",
+      "x": 19.5,
+      "y": 71.5
+    },
+    {
+      "id": "22",
+      "code": "HU",
+      "name": "Huesca",
+      "seats": 3,
+      "path": "M71 12H72V11H73V12H77V13H84V14H85V20H84V23H83V24H82V26H83V27H82V28H78V26H76V25H75V23H74V22H72V17H71Z",
+      "x": 78.5,
+      "y": 19.5
+    },
+    {
+      "id": "23",
+      "code": "J",
+      "name": "Jaén",
+      "seats": 5,
+      "path": "M42 62H50V61H52V62H54V61H57V62H58V66H57V67H56V68H55V70H54V71H49V72H47V73H44V71H43V69H42V66H43V63H42Z",
+      "x": 49.5,
+      "y": 66.5
+    },
+    {
+      "id": "24",
+      "code": "LE",
+      "name": "León",
+      "seats": 4,
+      "path": "M20 13H21V12H22V11H25V10H28V9H29V10H34V9H37V8H39V12H38V18H35V19H34V21H32V20H27V19H23V17H22V15H20Z",
+      "x": 28.5,
+      "y": 14.5
+    },
+    {
+      "id": "25",
+      "code": "L",
+      "name": "Lleida",
+      "seats": 4,
+      "path": "M82 24H83V23H84V20H85V14H84V11H85V12H88V13H90V14H91V16H92V15H93V16H94V17H93V22H92V23H91V26H89V27H88V28H86V29H82V27H83V26H82Z",
+      "x": 88.5,
+      "y": 20.5
+    },
+    {
+      "id": "26",
+      "code": "LO",
+      "name": "La Rioja",
+      "seats": 4,
+      "path": "M53 15H56V16H59V17H61V18H63V19H64V20H63V22H61V21H60V20H58V21H57V22H56V21H53Z",
+      "x": 57.5,
+      "y": 18.5
+    },
+    {
+      "id": "27",
+      "code": "LU",
+      "name": "Lugo",
+      "seats": 4,
+      "path": "M13 6H14V4H15V1H18V2H19V3H21V4H20V7H21V8H22V9H21V10H22V12H21V13H20V16H19V17H18V16H14V15H13Z",
+      "x": 17.5,
+      "y": 8.5
+    },
+    {
+      "id": "28",
+      "code": "M",
+      "name": "Madrid",
+      "seats": 38,
+      "path": "M40 41H41V42H40ZM41 40H42V38H43V37H44V36H45V35H46V33H47V32H48V31H49V32H50V37H51V38H52V41H53V44H48V43H47V42H45V41H41Z",
+      "x": 47.5,
+      "y": 38.5
+    },
+    {
+      "id": "29",
+      "code": "MA",
+      "name": "Málaga",
+      "seats": 11,
+      "path": "M31 82H32V81H33V79H35V77H36V76H38V75H42V77H43V78H44V79H46V80H47V81H41V82H40V83H39V84H37V83H36V84H34V85H33V84H32V83H31Z",
+      "x": 38.5,
+      "y": 79.5
+    },
+    {
+      "id": "30",
+      "code": "MU",
+      "name": "Murcia",
+      "seats": 10,
+      "path": "M60 65H61V64H62V63H67V59H69V58H70V59H71V63H72V64H71V66H72V67H73V68H74V69H73V70H74V71H73V72H72V71H71V72H68V73H64V72H63V68H61V67H60Z",
+      "x": 67.5,
+      "y": 67.5
+    },
+    {
+      "id": "31",
+      "code": "NA",
+      "name": "Navarra",
+      "seats": 5,
+      "path": "M58 14H60V11H62V9H63V8H64V7H67V9H68V10H71V11H72V12H71V14H69V15H68V17H67V21H68V22H67V23H66V22H63V20H64V19H63V18H61V17H59V15H58Z",
+      "x": 65.5,
+      "y": 12.5
+    },
+    {
+      "id": "32",
+      "code": "OR",
+      "name": "Ourense",
+      "seats": 4,
+      "path": "M9 15H10V14H13V15H14V16H18V17H19V16H20V15H22V17H23V18H22V19H21V20H20V22H18V23H15V22H12V23H10V16H9Z",
+      "x": 15.5,
+      "y": 19.5
+    },
+    {
+      "id": "33",
+      "code": "O",
+      "name": "Asturias",
+      "seats": 7,
+      "path": "M20 4H21V3H32V4H35V5H40V6H41V7H40V8H37V9H34V10H29V9H28V10H25V11H22V10H21V9H22V8H21V7H20Z",
+      "x": 29.5,
+      "y": 6.5
+    },
+    {
+      "id": "34",
+      "code": "P",
+      "name": "Palencia",
+      "seats": 3,
+      "path": "M37 18H38V12H39V10H42V11H44V14H43V19H44V21H45V22H46V23H45V24H40V23H38V22H37V21H38V20H37Z",
+      "x": 40.5,
+      "y": 19.5
+    },
+    {
+      "id": "35",
+      "code": "GC",
+      "name": "Las Palmas",
+      "seats": 8,
+      "path": "M98 70H99V69H101V71H100V72H98ZM106 69H107V70H106ZM107 67H108V65H109V66H110V67H109V69H107ZM109 63H111V62H112V64H110V65H109Z",
+      "x": 99.5,
+      "y": 70.5
+    },
+    {
+      "id": "36",
+      "code": "PO",
+      "name": "Pontevedra",
+      "seats": 7,
+      "path": "M4 19H5V13H6V12H9V11H13V14H10V15H9V16H10V19H9V20H6V21H4Z",
+      "x": 7.5,
+      "y": 16.5
+    },
+    {
+      "id": "37",
+      "code": "SA",
+      "name": "Salamanca",
+      "seats": 4,
+      "path": "M20 32H21V31H22V30H23V29H26V30H28V31H29V30H32V31H36V34H35V36H33V39H31V40H27V39H26V38H25V39H24V40H23V41H21V33H20Z",
+      "x": 27.5,
+      "y": 34.5
+    },
+    {
+      "id": "38",
+      "code": "TF",
+      "name": "Santa Cruz de Tenerife",
+      "seats": 7,
+      "path": "M85 71H87V72H85ZM86 65H88V66H87V67H86ZM89 69H91V70H89ZM92 68H93V67H95V66H96V68H95V70H93V69H92Z",
+      "x": 93.5,
+      "y": 68.5
+    },
+    {
+      "id": "39",
+      "code": "S",
+      "name": "Cantabria",
+      "seats": 5,
+      "path": "M39 8H40V7H41V6H45V5H51V6H52V7H51V8H50V9H47V10H46V12H47V13H44V11H42V10H39Z",
+      "x": 45.5,
+      "y": 8.5
+    },
+    {
+      "id": "40",
+      "code": "SG",
+      "name": "Segovia",
+      "seats": 3,
+      "path": "M39 31H40V30H41V28H44V27H45V26H46V27H50V28H51V29H52V30H50V31H48V32H47V33H46V35H45V36H43V37H42V36H41V34H40V32H39Z",
+      "x": 44.5,
+      "y": 30.5
+    },
+    {
+      "id": "41",
+      "code": "SE",
+      "name": "Sevilla",
+      "seats": 12,
+      "path": "M23 69H25V68H26V66H28V64H30V65H31V66H32V68H33V70H32V71H33V70H36V72H37V74H39V75H38V76H36V77H35V78H32V77H31V78H28V79H25V78H23V76H24V71H23Z",
+      "x": 29.5,
+      "y": 72.5
+    },
+    {
+      "id": "42",
+      "code": "SO",
+      "name": "Soria",
+      "seats": 2,
+      "path": "M49 26H50V25H51V24H53V23H54V21H56V22H57V21H58V20H60V21H61V22H63V23H64V25H63V26H62V28H61V31H62V32H58V31H57V30H55V29H54V30H52V29H51V28H50V27H49Z",
+      "x": 57.5,
+      "y": 25.5
+    },
+    {
+      "id": "43",
+      "code": "T",
+      "name": "Tarragona",
+      "seats": 6,
+      "path": "M81 31H82V29H86V28H88V27H89V26H91V27H92V28H93V30H91V31H89V32H87V33H86V35H87V36H86V37H84V38H83V37H82V36H81V33H82V32H81Z",
+      "x": 85.5,
+      "y": 31.5
+    },
+    {
+      "id": "44",
+      "code": "TE",
+      "name": "Teruel",
+      "seats": 3,
+      "path": "M64 39H65V38H66V33H67V32H69V31H71V32H72V31H74V29H76V30H77V31H79V32H82V33H81V36H79V35H77V36H76V37H77V40H76V41H75V42H74V43H73V44H72V45H71V44H70V43H69V42H68V43H67V42H66V41H65V40H64Z",
+      "x": 71.5,
+      "y": 37.5
+    },
+    {
+      "id": "45",
+      "code": "TO",
+      "name": "Toledo",
+      "seats": 6,
+      "path": "M33 43H37V42H38V41H39V42H41V41H45V42H47V43H48V44H53V47H54V50H51V51H49V52H45V51H44V50H45V49H43V50H41V49H40V50H38V49H37V51H36V50H35V46H34V45H33Z",
+      "x": 42.5,
+      "y": 45.5
+    },
+    {
+      "id": "46",
+      "code": "V",
+      "name": "Valencia/València",
+      "seats": 16,
+      "path": "M67 48H68V47H69V45H70V44H71V45H73V46H74V47H76V46H77V47H78V49H77V51H78V55H79V57H75V58H72V56H70V55H69V53H70V52H68V51H67ZM68 42H69V43H70V44H68Z",
+      "x": 73.5,
+      "y": 51.5
+    },
+    {
+      "id": "47",
+      "code": "VA",
+      "name": "Valladolid",
+      "seats": 5,
+      "path": "M34 19H35V18H37V20H38V21H37V22H38V23H40V24H45V27H44V28H41V30H40V31H34V27H35V26H34Z",
+      "x": 37.5,
+      "y": 25.5
+    },
+    {
+      "id": "48",
+      "code": "BI",
+      "name": "Bizkaia",
+      "seats": 8,
+      "path": "M50 8H51V9H50ZM51 7H53V6H54V5H56V6H58V10H54V8H53V9H52V8H51Z",
+      "x": 55.5,
+      "y": 7.5
+    },
+    {
+      "id": "49",
+      "code": "ZA",
+      "name": "Zamora",
+      "seats": 3,
+      "path": "M20 20H21V19H22V18H23V19H27V20H32V21H34V26H35V27H34V31H32V30H29V31H28V30H26V29H25V28H26V25H24V22H20Z",
+      "x": 29.5,
+      "y": 24.5
+    },
+    {
+      "id": "50",
+      "code": "Z",
+      "name": "Zaragoza",
+      "seats": 7,
+      "path": "M61 28H62V26H63V25H64V23H63V22H66V23H67V22H68V21H67V17H68V15H69V14H71V17H72V22H74V23H75V25H76V26H78V28H82V31H81V32H79V31H77V30H76V29H74V31H72V32H71V31H69V32H67V33H66V34H65V33H64V32H63V31H61Z",
+      "x": 70.5,
+      "y": 25.5
+    },
+    {
+      "id": "51",
+      "code": "CE",
+      "name": "Ceuta",
+      "seats": 1,
+      "path": "M86 80H88V81H89V82H93V81H94V83H91V84H89V85H88V84H87V83H86Z",
+      "x": 88.5,
+      "y": 82.5
+    },
+    {
+      "id": "52",
+      "code": "ML",
+      "name": "Melilla",
+      "seats": 1,
+      "path": "M107 80H109V82H110V83H109V84H110V85H108V84H107Z",
+      "x": 108.5,
+      "y": 82.5
+    }
+  ],
+  "insets": [
+    {
+      "name": "Canarias",
+      "x": 83,
+      "y": 60,
+      "width": 33,
+      "height": 15
+    },
+    {
+      "name": "Ceuta",
+      "x": 83,
+      "y": 77,
+      "width": 15,
+      "height": 12
+    },
+    {
+      "name": "Melilla",
+      "x": 101,
+      "y": 77,
+      "width": 15,
+      "height": 12
+    }
+  ],
+  "attribution": {
+    "geometry": "Emilio Gómez Fernández, Javi C. S. y Joost-Wim Boekesteijn",
+    "url": "https://github.com/jboekesteijn/provinces-of-spain/blob/master/Provinces_of_Spain.svg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "Pixelización y recuadros de Urna Píxel",
+    "seatsUrl": "https://www.boe.es/eli/es/rd/2026/10/05/806"
+  }
+}

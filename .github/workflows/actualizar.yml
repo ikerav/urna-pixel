@@ -1,0 +1,90 @@
+name: Actualizar datos electorales
+
+on:
+  workflow_dispatch:
+  schedule:
+    # UTC. Cinco minutos entre consultas previstas durante la noche y la jornada.
+    - cron: '2-59/5 * 29,30 11 *'
+    # Comprobaciones posteriores por si se publica el escrutinio general.
+    - cron: '17 10,20 1-10 12 *'
+
+permissions: {}
+
+concurrency:
+  group: actualizar-datos-electorales
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      cambios: ${{ steps.guardar.outputs.cambios }}
+    steps:
+      - name: Comprobar la convocatoria
+        id: ventana
+        env:
+          EVENTO: ${{ github.event_name }}
+        run: |
+          fecha=$(date -u +%Y-%m-%d)
+          if [[ "$EVENTO" == workflow_dispatch || ( "$fecha" > 2026-11-28 && "$fecha" < 2026-12-11 ) ]]; then
+            echo "activa=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.ventana.outputs.activa == 'true'
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Descargar resultados y participación
+        if: steps.ventana.outputs.activa == 'true'
+        id: datos
+        continue-on-error: true
+        env:
+          GENERALES29N_API_KEY: ${{ secrets.GENERALES29N_API_KEY }}
+        run: python3 scripts/live.py
+
+      - name: Descargar sondeos adicionales
+        if: steps.ventana.outputs.activa == 'true'
+        id: sondeos
+        continue-on-error: true
+        env:
+          POLL_FEED_URL: ${{ vars.POLL_FEED_URL || secrets.POLL_FEED_URL }}
+          POLL_FEED_TOKEN: ${{ secrets.POLL_FEED_TOKEN }}
+        run: python3 scripts/polls.py
+
+      - name: Guardar los ficheros que hayan cambiado
+        id: guardar
+        if: steps.ventana.outputs.activa == 'true'
+        env:
+          RAMA: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- data/live.json
+          if [[ -f data/polls-extra.json ]]; then git add -- data/polls-extra.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar los datos públicos de la jornada"
+          git pull --rebase origin "$RAMA"
+          git push origin "HEAD:$RAMA"
+          echo "cambios=true" >> "$GITHUB_OUTPUT"
+
+      - name: Informar de una fuente no disponible
+        if: steps.datos.outcome == 'failure' || steps.sondeos.outcome == 'failure'
+        env:
+          CAMBIOS: ${{ steps.guardar.outputs.cambios }}
+        run: |
+          echo "::warning::Alguna fuente ha fallado. Se conserva su última instantánea válida."
+          if [[ "$CAMBIOS" != true ]]; then exit 1; fi
+
+
+  publicar:
+    needs: actualizar
+    if: needs.actualizar.outputs.cambios == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

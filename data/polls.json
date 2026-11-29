@@ -1,0 +1,307 @@
+{
+  "electionId": "ES-G-2026-11-29",
+  "polls": [
+    {
+      "id": "40db-20261123",
+      "kind": "pre",
+      "pollster": "40dB.",
+      "publisher": "EL PAÍS / Cadena SER",
+      "publishedAt": "2026-11-23",
+      "fieldStart": "2026-11-10",
+      "fieldEnd": "2026-11-21",
+      "sample": 7500,
+      "method": "Entrevistas en línea con cuotas de sexo, edad, comunidad, hábitat y clase social.",
+      "margin": 1.1,
+      "confidence": 95,
+      "sourceUrl": "https://ep00.epimg.net/infografias/encuestas40db/2026/11-preelectoral2/PE2-cbe680f8658575bfec9654dda53767bbd334f392/2026_11_preelectoral2_voto.pdf",
+      "note": "Frente Amplio se desglosa de Compromís, Ara Més y UPC. El ámbito excluye Ceuta y Melilla. UPN-PP conserva sus dos escaños como candidatura navarra. Se utilizan las cifras de las páginas 6 y 7 del informe.",
+      "voteShare": {
+        "PP": 31.8,
+        "PSOE": 30.9,
+        "VOX": 17.3,
+        "FA": 3.9,
+        "SALF": 1.3,
+        "PODEMOS": 1.1,
+        "COMPROMIS": 1.3,
+        "ARAMES": 0.2,
+        "UPC": 0.3
+      },
+      "seats": {
+        "PP": [
+          125,
+          134
+        ],
+        "PSOE": [
+          116,
+          127
+        ],
+        "VOX": [
+          51,
+          61
+        ],
+        "FA": [
+          5,
+          6
+        ],
+        "COMPROMIS": [
+          3,
+          3
+        ],
+        "ARAMES": [
+          0,
+          1
+        ],
+        "UPC": [
+          0,
+          1
+        ],
+        "PODEMOS": [
+          0,
+          1
+        ]
+      },
+      "seatPoint": {
+        "PP": 128,
+        "PSOE": 124,
+        "VOX": 57,
+        "FA": 6,
+        "COMPROMIS": 3,
+        "ERC": 10,
+        "BILDU": 7,
+        "JUNTS": 4,
+        "PNV": 3,
+        "AA": 3,
+        "BNG": 2,
+        "UPN": 2,
+        "CC": 1,
+        "PODEMOS": 0,
+        "ARAMES": 0,
+        "UPC": 0
+      },
+      "nonComparable": []
+    },
+    {
+      "id": "dym-20261123",
+      "kind": "pre",
+      "pollster": "Instituto DYM",
+      "publisher": "20minutos",
+      "publishedAt": "2026-11-23",
+      "fieldStart": "2026-11-17",
+      "fieldEnd": "2026-11-19",
+      "sample": 1010,
+      "method": "Entrevistas en línea con cuotas de sexo, edad y ocupación.",
+      "margin": 3.1,
+      "confidence": 95.5,
+      "sourceUrl": "https://www.20minutos.es/nacional/psoe-sube-28-pero-sigue-lejos-pp-que-suma-mayoria-absoluta-con-vox_7063769_0.html",
+      "note": "El medio publica Frente Amplio sin desglosar las alianzas territoriales. Su cifra se conserva con esa etiqueta.",
+      "voteShare": {
+        "PP": 33.0,
+        "PSOE": 28.0,
+        "VOX": 18.0,
+        "FA": 6.9,
+        "PODEMOS": 1.3
+      },
+      "seats": {
+        "PP": [
+          132,
+          139
+        ],
+        "PSOE": [
+          107,
+          114
+        ],
+        "VOX": [
+          58,
+          64
+        ],
+        "FA": [
+          8,
+          13
+        ],
+        "PODEMOS": [
+          0,
+          0
+        ]
+      },
+      "seatPoint": {},
+      "nonComparable": [
+        "FA"
+      ]
+    },
+    {
+      "id": "gad3-20261122",
+      "kind": "pre",
+      "pollster": "GAD3",
+      "publisher": "ABC",
+      "publishedAt": "2026-11-22",
+      "fieldStart": "2026-11-16",
+      "fieldEnd": "2026-11-19",
+      "sample": 1501,
+      "method": "Entrevistas telefónicas con cuotas por sexo, edad y territorio (1.180 móviles y 321 fijos).",
+      "margin": 2.6,
+      "confidence": 95.5,
+      "sourceUrl": "https://www.gad3.com/barometro-abc-i-estimacion-de-voto-nacional-noviembre-2026-ii/",
+      "note": "El PP incorpora UPN-PP en Navarra. CHA figura por separado. El margen publicado por GAD3 hace referencia a 1.502 casos y la muestra declarada es de 1.501.",
+      "voteShare": {
+        "PP": 31.1,
+        "PSOE": 28.4,
+        "VOX": 18.1,
+        "FA": 5.8,
+        "COMPROMIS": 1.5,
+        "AA": 1.9,
+        "CHA": 0.3,
+        "ARAMES": 0.2,
+        "ERC": 2.6,
+        "JUNTS": 1.1,
+        "PNV": 1.0,
+        "BILDU": 1.6,
+        "BNG": 0.9,
+        "CC": 0.3
+      },
+      "seats": {},
+      "seatPoint": {
+        "PP": 131,
+        "PSOE": 110,
+        "VOX": 63,
+        "FA": 7,
+        "COMPROMIS": 5,
+        "AA": 3,
+        "CHA": 1,
+        "ARAMES": 1,
+        "ERC": 11,
+        "JUNTS": 4,
+        "PNV": 4,
+        "BILDU": 7,
+        "BNG": 2,
+        "CC": 1
+      },
+      "nonComparable": [
+        "PP",
+        "FA",
+        "CHA"
+      ]
+    },
+    {
+      "id": "cis-3584",
+      "kind": "pre",
+      "pollster": "CIS",
+      "publisher": "Centro de Investigaciones Sociológicas",
+      "publishedAt": "2026-11-12",
+      "fieldStart": "2026-10-07",
+      "fieldEnd": "2026-10-30",
+      "sample": 45074,
+      "method": "Entrevistas telefónicas. Estudio preelectoral 3584.",
+      "margin": 0.5,
+      "confidence": 95,
+      "sourceUrl": "https://www.cis.es/documents/d/guest/3584_estimacion-pdf",
+      "note": "Estimación sobre voto válido. El CIS denomina ERC-Podemos a la campaña conjunta en Cataluña. El guion en la tabla de escaños se conserva como ausencia de estimación numérica.",
+      "voteShare": {
+        "PSOE": 33.3,
+        "PP": 25.5,
+        "VOX": 18.4,
+        "FA": 4.7,
+        "ERC": 3.1,
+        "BILDU": 1.8,
+        "COMPROMIS": 1.6,
+        "AA": 1.5,
+        "JUNTS": 1.2,
+        "PODEMOS": 1.1,
+        "BNG": 1.0,
+        "PNV": 0.7,
+        "UPC": 0.4,
+        "ARAMES": 0.2,
+        "SALF": 1.4,
+        "CC": 0.2
+      },
+      "seats": {
+        "PSOE": [
+          134,
+          143
+        ],
+        "PP": [
+          98,
+          106
+        ],
+        "VOX": [
+          57,
+          65
+        ],
+        "FA": [
+          7,
+          11
+        ],
+        "ERC": [
+          10,
+          14
+        ],
+        "BILDU": [
+          7,
+          10
+        ],
+        "COMPROMIS": [
+          4,
+          6
+        ],
+        "AA": [
+          3,
+          4
+        ],
+        "JUNTS": [
+          2,
+          4
+        ],
+        "PODEMOS": [
+          0,
+          1
+        ],
+        "BNG": [
+          2,
+          3
+        ],
+        "PNV": [
+          2,
+          4
+        ],
+        "UPC": [
+          0,
+          2
+        ],
+        "ARAMES": [
+          0,
+          1
+        ]
+      },
+      "seatPoint": {},
+      "nonComparable": []
+    },
+    {
+      "id": "40db-20261109",
+      "kind": "pre",
+      "pollster": "40dB.",
+      "publisher": "EL PAÍS / Cadena SER",
+      "publishedAt": "2026-11-09",
+      "fieldStart": "2026-11-02",
+      "fieldEnd": "2026-11-04",
+      "sample": 2000,
+      "method": "Entrevistas en línea con cuotas de sexo, edad, comunidad, hábitat y clase social.",
+      "margin": 2.2,
+      "confidence": 95,
+      "sourceUrl": "https://ep00.epimg.net/infografias/encuestas40db/2026/11-preelectoral/2026_11_preelectoral_informe.pdf",
+      "note": "Frente Amplio se desglosa de Compromís, Ara Més y UPC. El ámbito excluye Ceuta y Melilla. Se reproducen los porcentajes desglosados en la nota del gráfico de estimación de voto.",
+      "voteShare": {
+        "PP": 31.9,
+        "PSOE": 29.9,
+        "VOX": 18.0,
+        "FA": 3.4,
+        "SALF": 2.0,
+        "PODEMOS": 1.2,
+        "COMPROMIS": 1.1,
+        "UPC": 0.3,
+        "ARAMES": 0.2
+      },
+      "seats": {},
+      "seatPoint": {},
+      "nonComparable": []
+    }
+  ]
+}

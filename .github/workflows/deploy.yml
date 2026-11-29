@@ -1,0 +1,47 @@
+name: Publicar UrnaPixel
+on:
+  push:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: urnapixel-github-pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Comprobar los datos y el sitio
+        run: |
+          python3 scripts/archive_verify.py
+          python3 scripts/live_test.py
+          python3 scripts/polls_test.py
+          node --check core.js
+          node --check views.js
+          node --check app.js
+      - uses: actions/configure-pages@v5
+      - name: Preparar los archivos públicos
+        run: |
+          mkdir _site
+          cp index.html styles.css core.js views.js app.js _site/
+          cp -R assets data _site/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Publicar
+        id: despliegue
+        uses: actions/deploy-pages@v4
+

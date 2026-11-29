@@ -1,0 +1,9 @@
+# Congreso del 23 de julio de 2023
+
+El archivo `data/archive-2023.json` contiene el escrutinio definitivo publicado el 1 de septiembre de 2023 por la Junta Electoral Central. Incluye las 50 provincias, Ceuta y Melilla. Los códigos de circunscripción corresponden a los del INE y conservan el cero inicial. [Resumen oficial y cuadros de la JEC](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-18907) · [PDF con el cuadro de participación](https://www.boe.es/boe/dias/2023/09/01/pdfs/BOE-A-2023-18907.pdf)
+
+- **Participación definitiva.** El cuadro I recoge a residentes en España y en el extranjero y las certificaciones censales específicas de alta. Los 24.952.447 votantes sobre 37.469.458 electores dan un 66,59 %. La cifra que difundieron los medios la noche del 23J utilizaba otro censo.
+- **Votos y escaños.** Se transcriben los cuadros II y III. El archivo suma los votos y escaños del PSC en la fila PSOE y conserva el resto de siglas del cuadro, incluidas las candidaturas sin representación. Una candidatura sin fila provincial carece de cifra publicada en esa provincia. Los porcentajes se calculan sobre votos válidos, incluidos los blancos. Los votos nulos se incluyen en el total de votantes.
+- **Avances nacionales.** A las 14:00 se comunicó el 40,48 % y a las 18:00 el 53,12 %. Se refieren al voto presencial contabilizado en esos avances. El archivo no incluye avances provinciales. [Primer avance](https://www.europapress.es/nacional/noticia-23j-participacion-14-horas-sube-25-puntos-alcanza-4047-20230723142503.html) · [Segundo avance](https://www.europapress.es/nacional/noticia-23j-participacion-baja-casi-cuatro-puntos-18-horas-queda-53-20230723181758.html)
+
+Ejecuta `python3 scripts/archive_verify.py` para contrastar las sumas de las 52 circunscripciones con el total publicado de cada candidatura, los escaños por partido y los totales de votantes, blancos, nulos y votos válidos.

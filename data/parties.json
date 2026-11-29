@@ -1,0 +1,192 @@
+[
+  {
+    "id": "PP",
+    "label": "PP",
+    "name": "Partido Popular",
+    "color": "#418ff1",
+    "person": "Alberto Núñez Feijóo",
+    "role": "Cabeza de lista al Congreso por Madrid",
+    "sprite": "feijoo",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "PSOE",
+    "label": "PSOE",
+    "name": "Partido Socialista Obrero Español",
+    "color": "#ef5e6a",
+    "person": "Pedro Sánchez",
+    "role": "Cabeza de lista al Congreso por Madrid",
+    "sprite": "sanchez",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "VOX",
+    "label": "Vox",
+    "name": "Vox",
+    "color": "#77ae45",
+    "person": "Santiago Abascal",
+    "role": "Cabeza de lista al Congreso por Madrid",
+    "sprite": "abascal",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "FA",
+    "label": "Frente Amplio",
+    "name": "Frente Amplio",
+    "color": "#e37f65",
+    "person": "Ada Colau",
+    "role": "Cabeza de lista al Congreso por Barcelona",
+    "sprite": "colau",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "PODEMOS",
+    "label": "Podemos",
+    "name": "Podemos",
+    "color": "#aa75cb",
+    "person": "Irene Montero",
+    "role": "Cabeza de lista al Congreso por Madrid",
+    "sprite": "montero",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "ERC",
+    "label": "ERC",
+    "name": "Esquerra Republicana de Catalunya",
+    "color": "#e7b34c",
+    "person": "Gabriel Rufián",
+    "role": "Cabeza de lista al Congreso por Barcelona",
+    "sprite": "rufian",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "BILDU",
+    "label": "EH Bildu",
+    "name": "Euskal Herria Bildu",
+    "color": "#74a64d",
+    "person": "Oskar Matute",
+    "role": "Cabeza de lista al Congreso por Bizkaia",
+    "sprite": "matute",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "JUNTS",
+    "label": "Junts",
+    "name": "Junts per Catalunya",
+    "color": "#48b9b0",
+    "person": "Míriam Nogueras",
+    "role": "Cabeza de lista al Congreso por Barcelona",
+    "sprite": "nogueras",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "PNV",
+    "label": "EAJ-PNV",
+    "name": "Euzko Alderdi Jeltzalea–Partido Nacionalista Vasco",
+    "color": "#459870",
+    "person": "Maribel Vaquero",
+    "role": "Cabeza de lista al Congreso por Gipuzkoa",
+    "sprite": "vaquero",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "BNG",
+    "label": "BNG",
+    "name": "Bloque Nacionalista Galego",
+    "color": "#73acd9",
+    "person": "Néstor Rego",
+    "role": "Cabeza de lista al Congreso por A Coruña",
+    "sprite": "rego",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "CC",
+    "label": "CC",
+    "name": "Coalición Canaria–Municipalistas Primero Canarias",
+    "color": "#eccd53",
+    "person": "Cristina Valido",
+    "role": "Cabeza de lista al Congreso por Santa Cruz de Tenerife",
+    "sprite": "valido",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "UPN",
+    "label": "UPN-PP",
+    "name": "Unión del Pueblo Navarro en coalición con el Partido Popular",
+    "color": "#447ab8",
+    "person": "Leticia San Martín",
+    "role": "Cabeza de lista al Congreso por Navarra",
+    "sprite": "sanmartin",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "SALF",
+    "label": "SALF",
+    "name": "Se Acabó La Fiesta",
+    "color": "#997966",
+    "person": "Alvise Pérez",
+    "role": "Cabeza de lista al Congreso por Madrid",
+    "sprite": "alvise",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "D21",
+    "label": "D21",
+    "name": "Democracia para el Siglo 21",
+    "color": "#87aabf",
+    "person": "Miriam González Durántez",
+    "role": "Cabeza de lista al Congreso por Madrid",
+    "sprite": "gonzalez",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "COMPROMIS",
+    "label": "Compromís–FV",
+    "name": "Compromís: Front Valencià",
+    "color": "#ef9b45",
+    "person": "Àgueda Micó",
+    "role": "Cabeza de lista al Congreso por Valencia",
+    "sprite": "mico",
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "AA",
+    "label": "Adelante Andalucía",
+    "name": "Adelante Andalucía",
+    "color": "#55ac8c",
+    "person": "José Ignacio García",
+    "role": "Portavoz de Adelante Andalucía",
+    "sprite": "garcia",
+    "sourceUrl": "https://www.diariodecadiz.es/andalucia/adelante-acudira-solitario-29n-luchara_0_2008155916.html"
+  },
+  {
+    "id": "UPC",
+    "label": "UPC",
+    "name": "Unidad del Pueblo Canario",
+    "color": "#c9883a",
+    "person": null,
+    "role": null,
+    "sprite": null,
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "ARAMES",
+    "label": "Ara Més",
+    "name": "Ara Més–Front Ampli",
+    "color": "#72ab70",
+    "person": null,
+    "role": null,
+    "sprite": null,
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  },
+  {
+    "id": "CHA",
+    "label": "CHA",
+    "name": "Chunta Aragonesista",
+    "color": "#cea647",
+    "person": null,
+    "role": null,
+    "sprite": null,
+    "sourceUrl": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23103"
+  }
+]
